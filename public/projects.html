@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | ProjectFlow</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="projects">
+    <main class="app-shell container">
+      <header id="app-nav"></header>
+      <section class="grid-2">
+        <article class="card">
+          <h2>Create Project</h2>
+          <form id="project-form" class="form-grid">
+            <input name="name" placeholder="Project name" required />
+            <textarea name="description" placeholder="Project description"></textarea>
+            <button class="btn primary" type="submit">Create</button>
+          </form>
+        </article>
+        <article class="card">
+          <h2>Add Member</h2>
+          <form id="member-form" class="form-grid">
+            <input name="projectId" type="number" placeholder="Project ID" required />
+            <input name="email" type="email" placeholder="Member email" required />
+            <select name="role">
+              <option value="MEMBER">Member</option>
+              <option value="OWNER">Owner</option>
+            </select>
+            <button class="btn primary" type="submit">Add Member</button>
+          </form>
+        </article>
+      </section>
+      <section class="card">
+        <div class="section-head">
+          <h2>Your Projects</h2>
+          <button class="btn ghost" id="refresh-projects">Refresh</button>
+        </div>
+        <div id="project-list"></div>
+      </section>
+      <p id="page-message" class="muted"></p>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

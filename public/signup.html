@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup | ProjectFlow</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="signup">
+    <main class="container auth-wrap">
+      <section class="card auth-card">
+        <h1>Create account</h1>
+        <p class="subtext">Start managing your projects and team.</p>
+        <form id="signup-form" class="form-grid">
+          <input name="name" placeholder="Full name" required />
+          <input name="email" type="email" placeholder="Email" required />
+          <input name="password" type="password" placeholder="Password (min 6)" required />
+          <select name="role">
+            <option value="MEMBER">Member</option>
+            <option value="ADMIN">Admin</option>
+          </select>
+          <button class="btn primary" type="submit">Signup</button>
+        </form>
+        <p id="auth-message" class="muted"></p>
+        <p class="muted">Already registered? <a href="/login.html">Login</a>.</p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tasks | ProjectFlow</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="tasks">
+    <main class="app-shell container">
+      <header id="app-nav"></header>
+      <section class="grid-2">
+        <article class="card">
+          <h2>Create Task</h2>
+          <form id="task-form" class="form-grid">
+            <input name="projectId" type="number" placeholder="Project ID" required />
+            <input name="title" placeholder="Task title" required />
+            <textarea name="description" placeholder="Task description"></textarea>
+            <input name="assigneeId" type="number" placeholder="Assignee ID (optional)" />
+            <input name="dueDate" type="datetime-local" />
+            <button class="btn primary" type="submit">Create Task</button>
+          </form>
+        </article>
+        <article class="card">
+          <h2>Update Status</h2>
+          <form id="status-form" class="form-grid">
+            <input name="taskId" type="number" placeholder="Task ID" required />
+            <select name="status">
+              <option value="TODO">TODO</option>
+              <option value="IN_PROGRESS">IN PROGRESS</option>
+              <option value="DONE">DONE</option>
+            </select>
+            <button class="btn primary" type="submit">Update Status</button>
+          </form>
+        </article>
+      </section>
+      <section class="card">
+        <div class="section-head">
+          <h2>Task Board</h2>
+          <button class="btn ghost" id="refresh-tasks">Refresh</button>
+        </div>
+        <div id="task-list"></div>
+      </section>
+      <p id="page-message" class="muted"></p>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
